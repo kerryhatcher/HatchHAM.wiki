@@ -2,6 +2,10 @@ Welcome to the HatchHAM wiki!
 
 This is a collection of tools to help manage and program radios. 
 
+
+***
+
+
 # hd1conman
 
 hd1conman is not out to steal your inheritance. Use it to create properly formatted contact list for use in the HD1 programming software. Pass in filter flags to narrow the list. 
@@ -20,6 +24,9 @@ Usage of ./hd1conman:
         State
 ```
 
-[Windows](https://github.com/kerryhatcher/HatchHAM/releases/latest/download/hd1conman_windows_amd64.exe)
-[Linux](https://github.com/kerryhatcher/HatchHAM/releases/latest/download/hd1conman_linux_amd64)
-[Mac](https://github.com/kerryhatcher/HatchHAM/releases/latest/download/hd1conman_darwin_amd64)
+***
+
+### Download for: 
+[Windows](https://github.com/kerryhatcher/HatchHAM/releases/latest/download/hd1conman_windows_amd64.exe)   
+[Linux](https://github.com/kerryhatcher/HatchHAM/releases/latest/download/hd1conman_linux_amd64)   
+[Mac](https://github.com/kerryhatcher/HatchHAM/releases/latest/download/hd1conman_darwin_amd64)   
